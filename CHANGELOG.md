@@ -4,6 +4,13 @@
 
 - **workflow:** added build step and switched to pnpm ([f8304c2](https://github.com/fransek/package-template/commit/f8304c24ea93083611b17e82d0519b4fe07d94a6))
 
+## [2.1.1](https://github.com/fransek/package-template/compare/v2.1.0...v2.1.1) (2026-11-29)
+
+
+### Bug Fixes
+
+* mark the CommonJS build as CommonJS ([#16](https://github.com/fransek/package-template/issues/16)) ([cc56b5b](https://github.com/fransek/package-template/commit/cc56b5b616e304d3e883f4502f284d5a89e8d02e))
+
 ## [2.1.0](https://github.com/fransek/package-template/compare/v2.0.0...v2.1.0) (2026-09-17)
 
 
