@@ -16,6 +16,10 @@ Releases are created by [release-please](https://github.com/googleapis/release-p
 [trusted publishing](https://docs.npmjs.com/trusted-publishers) and [staged publishing](https://docs.npmjs.com/staged-publishing),
 so no npm token is stored in the repository.
 
+Versioning is configured in `release-please-config.json`. While a package is below 1.0.0, `bump-minor-pre-major` makes
+breaking changes bump the minor version instead of jumping to 1.0.0 — release 1.0.0 deliberately with a
+`Release-As: 1.0.0` commit footer.
+
 One-time setup on npmjs.com, under the package's _Settings → Trusted publisher_:
 
 - Publisher: GitHub Actions
